@@ -1,0 +1,44 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Build outputs
+.dist/
+dist/
+build/
+**/build/
+
+# Next.js
+.next/
+**/.next/
+.vercel/
+
+# Coverage and reports
+coverage/
+**/coverage/
+
+# Env files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Caches
+.cache/
+.eslintcache
+.turbo/
+
+# Misc
+*.tgz
